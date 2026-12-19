@@ -10,7 +10,7 @@
     "generate-routes": "tsr generate",
     "build": "vite build",
     "preview": "vite preview",
-    "start": "node .output/server/index.mjs",
+    "start": "bun .output/server/index.mjs",
     "lint": "eslint",
     "format": "prettier --write . && eslint --fix",
     "check": "prettier --check ."
@@ -61,5 +61,11 @@
       "esbuild",
       "lightningcss"
     ]
-  }
+  },
+  "packageManager": "bun@1.5.0",
+  "trustedDependencies": [
+    "esbuild",
+    "lightningcss",
+    "unrs-resolver"
+  ]
 }

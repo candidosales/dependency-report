@@ -28,8 +28,8 @@ It is necessary to create your `Personal Access Token` for the server to be allo
 
 ```bash
 cd web/
-pnpm install # Install dependencies
-pnpm dev
+bun install # Install dependencies
+bun run dev
 ```
 
 Will boot on the port `3000`. [http://localhost:3000](http://localhost:3000).
