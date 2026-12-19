@@ -28,8 +28,8 @@ O projeto é dividido em duas pastas:
 
 ```bash
 cd web/
-pnpm install # Instalar dependências
-pnpm dev
+bun install # Instalar dependências
+bun run dev
 ```
 
 Irá inicializar na porta `3000`. [http://localhost:3000](http://localhost:3000).
